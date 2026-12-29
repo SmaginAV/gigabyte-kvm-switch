@@ -1,0 +1,20 @@
+# Local build and editor files
+/bin/
+/obj/
+.vs/
+.vscode/
+.idea/
+*.exe
+*.dll
+*.pdb
+*.lnk
+*.user
+*.suo
+*.log
+*.zip
+*.txt
+.env
+.env.*
+*.png
+*.jpg
+*.html
